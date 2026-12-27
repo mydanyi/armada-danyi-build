@@ -273,7 +273,7 @@ jobs:
         # draft until the PATCH below, so an incomplete attachment is never
         # exposed publicly.
         if: ${{ success() && github.event.inputs.publish_release == 'true' }}
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           tag_name: v${{ env.ARMADA_VERSION }}
           name: Armada Danyi ${{ env.ARMADA_VERSION }}
